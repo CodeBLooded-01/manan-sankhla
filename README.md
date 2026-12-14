@@ -44,6 +44,11 @@ A responsive, neon-inspired event landing page with sections for the event overv
 
 **Technologies:** React, TypeScript, Vite, Tailwind CSS, React Router
 
+### [Disaster Preparedness Education System](https://github.com/CodeBLooded-01/Sih-project)
+A six-member Smart India Hackathon team project focused on disaster-awareness learning for schools and colleges, with a planned scope covering educational modules, safety guidance, drills, quizzes, multilingual content, and emergency-support concepts.
+
+**Technologies:** HTML, CSS, Bootstrap, JavaScript, Django
+
 ## Current Focus
 
 - Practising Data Structures & Algorithms.

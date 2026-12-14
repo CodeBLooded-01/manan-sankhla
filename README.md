@@ -2,11 +2,11 @@
 
 # Hi, I'm Manan Sankhla 👋
 
-### Computer Science Engineering Student | Full-Stack Developer
+### Computer Science Engineering Student | Full-Stack Development | Problem Solving
 
-I enjoy building practical web applications, solving problems, and learning how software systems work end to end.
+I enjoy turning ideas into practical software, learning how systems work, and improving through hands-on projects.
 
-[GitHub](https://github.com/CodeBLooded-01) · [Repositories](https://github.com/CodeBLooded-01?tab=repositories)
+[GitHub Profile](https://github.com/CodeBLooded-01) · [Repositories](https://github.com/CodeBLooded-01?tab=repositories)
 
 </div>
 
@@ -14,39 +14,41 @@ I enjoy building practical web applications, solving problems, and learning how 
 
 ## About Me
 
-- 🎓 B.Tech student in Computer Science Engineering at JECRC Foundation (2023–2027).
+- 🎓 B.Tech student in Computer Science Engineering at JECRC Foundation.
 - 💻 Interested in full-stack development, backend engineering, and problem solving.
-- 🌱 Currently strengthening my foundations in Data Structures & Algorithms and modern web development.
-- 🤝 Interested in collaborating on useful, well-documented software projects.
+- 🧠 Strengthening my foundations in Data Structures & Algorithms and core CS concepts.
+- 🛠️ I learn by building projects, exploring new tools, and improving code quality.
+- 🤝 Open to collaborating on useful, well-documented software projects.
 
 ## Tech Stack
 
-**Languages**
-- C, C++, Python, Java, JavaScript, SQL
+**Languages:** C, C++, Python, Java, JavaScript, SQL
 
-**Frontend**
-- HTML5, CSS3, Bootstrap
+**Frontend:** HTML5, CSS3, Bootstrap, React, TypeScript, Tailwind CSS
 
-**Backend & Frameworks**
-- Django, Node.js, Express.js
+**Backend:** Django, Node.js, Express.js
 
-**Databases**
-- SQLite, MongoDB
+**Databases:** SQLite, PostgreSQL, MongoDB
 
-**Tools**
-- Git, GitHub, Visual Studio Code
+**Tools:** Git, GitHub, Visual Studio Code, Vite
 
-## Selected Projects
+## Featured Projects
 
-- **[HomeCartWithCWH](https://github.com/CodeBLooded-01/E-commerce-website)** — Django and Bootstrap e-commerce application. The repository documents product browsing, cart, checkout, payment handling, order tracking, feedback, and blog functionality.
-- **[SIH Project](https://github.com/CodeBLooded-01/Sih-project)** — Repository for my Smart India Hackathon project. See the project repository for current implementation details.
-- **[Event Ignition](https://github.com/CodeBLooded-01/event-ignition)** — Web project built with a modern TypeScript/Vite toolchain. Further project documentation is in progress.
+### [HomeCartWithCWH](https://github.com/CodeBLooded-01/E-commerce-website)
+A Django-based e-commerce learning project featuring product browsing by category, product search and detail pages, contact submissions, order creation and tracking, blog pages, and a checkout/payment callback flow configured for a staging environment.
+
+**Technologies:** Python, Django, Bootstrap, PostgreSQL
+
+### [NovaFest — Event Landing Page](https://github.com/CodeBLooded-01/event-ignition)
+A responsive, neon-inspired event landing page with sections for the event overview, lineup, schedule, experiences, tickets, FAQs, and contact.
+
+**Technologies:** React, TypeScript, Vite, Tailwind CSS, React Router
 
 ## Current Focus
 
-- Practising Data Structures and Algorithms.
-- Building reliable backend APIs and full-stack applications.
-- Improving code quality, testing, and project documentation.
+- Practising Data Structures & Algorithms.
+- Building reliable full-stack applications and backend features.
+- Improving testing, documentation, and software engineering fundamentals.
 
 ---
 
